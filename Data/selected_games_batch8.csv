@@ -1,0 +1,51 @@
+gameId,season,game_datetime,home_team,away_team
+22400078,2024-25,2024-10-25 19:00:00,Toronto Raptors,Philadelphia 76ers
+22400192,2024-25,2024-11-08 20:00:00,Oklahoma City Thunder,Houston Rockets
+22400228,2024-25,2024-11-14 21:00:00,Utah Jazz,Dallas Mavericks
+22400261,2024-25,2024-11-21 19:30:00,Toronto Raptors,Minnesota Timberwolves
+22400287,2024-25,2024-11-27 19:00:00,Cleveland Cavaliers,Atlanta Hawks
+22400343,2024-25,2024-12-07 19:30:00,New York Knicks,Detroit Pistons
+22400347,2024-25,2024-12-08 13:00:00,Chicago Bulls,Philadelphia 76ers
+22400366,2024-25,2024-12-19 20:00:00,Memphis Grizzlies,Golden State Warriors
+22400371,2024-25,2024-12-19 22:00:00,Portland Trail Blazers,Denver Nuggets
+22400460,2024-25,2025-01-01 20:00:00,Houston Rockets,Dallas Mavericks
+22400468,2024-25,2025-01-02 22:30:00,Los Angeles Lakers,Portland Trail Blazers
+22400546,2024-25,2025-01-12 20:00:00,Utah Jazz,Brooklyn Nets
+22400565,2024-25,2025-01-15 21:30:00,Minnesota Timberwolves,Golden State Warriors
+22400579,2024-25,2025-01-17 20:00:00,Miami Heat,Denver Nuggets
+22400637,2024-25,2025-01-25 19:00:00,Charlotte Hornets,New Orleans Pelicans
+22400672,2024-25,2025-01-29 21:00:00,Phoenix Suns,Minnesota Timberwolves
+22400683,2024-25,2025-01-31 20:00:00,New Orleans Pelicans,Boston Celtics
+22400691,2024-25,2025-02-01 20:00:00,Oklahoma City Thunder,Sacramento Kings
+22400719,2024-25,2025-02-05 19:00:00,Atlanta Hawks,San Antonio Spurs
+22400841,2024-25,2025-02-26 19:30:00,Miami Heat,Atlanta Hawks
+22400890,2024-25,2025-03-04 22:30:00,Los Angeles Lakers,New Orleans Pelicans
+22400913,2024-25,2025-03-08 19:00:00,Houston Rockets,New Orleans Pelicans
+22400926,2024-25,2025-03-09 21:00:00,Portland Trail Blazers,Detroit Pistons
+22401126,2024-25,2025-04-04 22:30:00,Los Angeles Lakers,New Orleans Pelicans
+22401188,2024-25,2025-04-13 13:00:00,Brooklyn Nets,New York Knicks
+22500094,2025-26,2025-10-24 20:00:00,Memphis Grizzlies,Miami Heat
+22500099,2025-26,2025-10-24 22:30:00,LA Clippers,Phoenix Suns
+22500111,2025-26,2025-10-26 19:30:00,Dallas Mavericks,Toronto Raptors
+22500181,2025-26,2025-11-05 22:00:00,Sacramento Kings,Golden State Warriors
+22500035,2025-26,2025-11-07 20:00:00,Milwaukee Bucks,Chicago Bulls
+22500187,2025-26,2025-11-08 20:00:00,Miami Heat,Portland Trail Blazers
+22500039,2025-26,2025-11-14 19:00:00,New York Knicks,Miami Heat
+22500318,2025-26,2025-12-02 19:00:00,Philadelphia 76ers,Washington Wizards
+22501220,2025-26,2025-12-14 19:00:00,Minnesota Timberwolves,Sacramento Kings
+22500382,2025-26,2025-12-19 19:00:00,New York Knicks,Philadelphia 76ers
+22500397,2025-26,2025-12-21 18:00:00,Brooklyn Nets,Toronto Raptors
+22500537,2025-26,2026-01-09 21:00:00,Denver Nuggets,Atlanta Hawks
+22500581,2025-26,2026-01-15 19:30:00,Houston Rockets,Oklahoma City Thunder
+22500600,2025-26,2026-01-17 21:00:00,Denver Nuggets,Washington Wizards
+22500602,2025-26,2026-01-18 12:00:00,Memphis Grizzlies,Orlando Magic
+22500014,2025-26,2026-01-19 13:00:00,Atlanta Hawks,Milwaukee Bucks
+22500655,2025-26,2026-01-25 20:00:00,Phoenix Suns,Miami Heat
+22500723,2025-26,2026-02-03 20:00:00,Oklahoma City Thunder,Orlando Magic
+22500810,2025-26,2026-02-20 22:00:00,Portland Trail Blazers,Denver Nuggets
+22500876,2025-26,2026-03-01 20:00:00,Dallas Mavericks,Oklahoma City Thunder
+22501025,2025-26,2026-03-21 19:00:00,New Orleans Pelicans,Cleveland Cavaliers
+22501164,2025-26,2026-04-08 22:00:00,Phoenix Suns,Dallas Mavericks
+22501192,2025-26,2026-04-12 18:00:00,Toronto Raptors,Brooklyn Nets
+22501190,2025-26,2026-04-12 18:00:00,New York Knicks,Charlotte Hornets
+22501193,2025-26,2026-04-12 20:30:00,Dallas Mavericks,Chicago Bulls
