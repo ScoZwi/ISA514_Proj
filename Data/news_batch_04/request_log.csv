@@ -1,0 +1,41 @@
+gameId,season,team,side,query,window_start_utc,cutoff_utc,status,http_status,total_found,returned,retrieved_at
+22400182,2024-25,Milwaukee Bucks,home,"(""Milwaukee Bucks"") | ((""Bucks"") + (NBA | basketball))",2024-11-06 00:00:00+00:00,2024-11-08 00:00:00+00:00,success,200,1,1,2026-12-01T00:23:30.007703+00:00
+22400182,2024-25,Utah Jazz,away,"(""Utah Jazz"") | ((""Jazz"") + (NBA | basketball))",2024-11-06 00:00:00+00:00,2024-11-08 00:00:00+00:00,success,200,0,0,2026-12-01T00:23:33.535408+00:00
+22400279,2024-25,Indiana Pacers,home,"(""Indiana Pacers"") | ((""Pacers"") + (NBA | basketball))",2024-11-23 23:00:00+00:00,2024-11-25 23:00:00+00:00,success,200,1,1,2026-12-01T00:23:37.091238+00:00
+22400279,2024-25,New Orleans Pelicans,away,"(""New Orleans Pelicans"") | ((""Pelicans"") + (NBA | basketball))",2024-11-23 23:00:00+00:00,2024-11-25 23:00:00+00:00,success,200,1,1,2026-12-01T00:23:40.601111+00:00
+22400049,2024-25,Portland Trail Blazers,home,"(""Portland Trail Blazers"") | ((""Trail Blazers"") + (NBA | basketball))",2024-11-28 02:00:00+00:00,2024-11-30 02:00:00+00:00,success,200,0,0,2026-12-01T00:23:44.184401+00:00
+22400049,2024-25,Sacramento Kings,away,"(""Sacramento Kings"") | ((""Kings"") + (NBA | basketball))",2024-11-28 02:00:00+00:00,2024-11-30 02:00:00+00:00,success,200,0,0,2026-12-01T00:23:47.689179+00:00
+22400509,2024-25,Cleveland Cavaliers,home,"(""Cleveland Cavaliers"") | ((""Cavaliers"") + (NBA | basketball))",2025-01-06 23:00:00+00:00,2025-01-08 23:00:00+00:00,success,200,1,1,2026-12-01T00:23:51.172848+00:00
+22400509,2024-25,Oklahoma City Thunder,away,"(""Oklahoma City Thunder"") | ((""Thunder"") + (NBA | basketball))",2025-01-06 23:00:00+00:00,2025-01-08 23:00:00+00:00,success,200,2,2,2026-12-01T00:23:54.784206+00:00
+22400587,2024-25,Boston Celtics,home,"(""Boston Celtics"") | ((""Celtics"") + (NBA | basketball))",2025-01-16 23:00:00+00:00,2025-01-18 23:00:00+00:00,success,200,2,2,2026-12-01T00:23:58.776849+00:00
+22400587,2024-25,Atlanta Hawks,away,"(""Atlanta Hawks"") | ((""Hawks"") + (NBA | basketball))",2025-01-16 23:00:00+00:00,2025-01-18 23:00:00+00:00,success,200,1,1,2026-12-01T00:24:02.569192+00:00
+22400652,2024-25,Miami Heat,home,"(""Miami Heat"") | ((""Heat"") + (NBA | basketball))",2025-01-25 23:30:00+00:00,2025-01-27 23:30:00+00:00,success,200,5,3,2026-12-01T00:24:06.309259+00:00
+22400652,2024-25,Orlando Magic,away,"(""Orlando Magic"") | ((""Magic"") + (NBA | basketball))",2025-01-25 23:30:00+00:00,2025-01-27 23:30:00+00:00,success,200,3,3,2026-12-01T00:24:09.928863+00:00
+22400660,2024-25,Philadelphia 76ers,home,"(""Philadelphia 76ers"") | ((""76ers"" | ""Sixers"") + (NBA | basketball))",2025-01-26 23:30:00+00:00,2025-01-28 23:30:00+00:00,success,200,1,1,2026-12-01T00:24:13.541297+00:00
+22400660,2024-25,Los Angeles Lakers,away,"(""Los Angeles Lakers"") | ((""Lakers"") + (NBA | basketball))",2025-01-26 23:30:00+00:00,2025-01-28 23:30:00+00:00,success,200,6,3,2026-12-01T00:24:17.442351+00:00
+22400676,2024-25,Memphis Grizzlies,home,"(""Memphis Grizzlies"") | ((""Grizzlies"") + (NBA | basketball))",2025-01-29 01:30:00+00:00,2025-01-31 01:30:00+00:00,success,200,0,0,2026-12-01T00:24:21.025285+00:00
+22400676,2024-25,Houston Rockets,away,"(""Houston Rockets"") | ((""Rockets"") + (NBA | basketball))",2025-01-29 01:30:00+00:00,2025-01-31 01:30:00+00:00,success,200,2,2,2026-12-01T00:24:24.624894+00:00
+22400680,2024-25,Detroit Pistons,home,"(""Detroit Pistons"") | ((""Pistons"") + (NBA | basketball))",2025-01-29 23:00:00+00:00,2025-01-31 23:00:00+00:00,success,200,3,3,2026-12-01T00:24:28.142930+00:00
+22400680,2024-25,Dallas Mavericks,away,"(""Dallas Mavericks"") | ((""Mavericks"") + (NBA | basketball))",2025-01-29 23:00:00+00:00,2025-01-31 23:00:00+00:00,success,200,1,1,2026-12-01T00:24:31.772365+00:00
+22401153,2024-25,Oklahoma City Thunder,home,"(""Oklahoma City Thunder"") | ((""Thunder"") + (NBA | basketball))",2025-04-06 23:00:00+00:00,2025-04-08 23:00:00+00:00,success,200,2,2,2026-12-01T00:24:35.278623+00:00
+22401153,2024-25,Los Angeles Lakers,away,"(""Los Angeles Lakers"") | ((""Lakers"") + (NBA | basketball))",2025-04-06 23:00:00+00:00,2025-04-08 23:00:00+00:00,success,200,2,2,2026-12-01T00:24:38.789357+00:00
+22500178,2025-26,Denver Nuggets,home,"(""Denver Nuggets"") | ((""Nuggets"") + (NBA | basketball))",2025-11-04 01:00:00+00:00,2025-11-06 01:00:00+00:00,success,200,1,1,2026-12-01T00:24:42.310258+00:00
+22500178,2025-26,Miami Heat,away,"(""Miami Heat"") | ((""Heat"") + (NBA | basketball))",2025-11-04 01:00:00+00:00,2025-11-06 01:00:00+00:00,success,200,1,1,2026-12-01T00:24:45.820204+00:00
+22500272,2025-26,Milwaukee Bucks,home,"(""Milwaukee Bucks"") | ((""Bucks"") + (NBA | basketball))",2025-11-21 00:00:00+00:00,2025-11-23 00:00:00+00:00,success,200,2,2,2026-12-01T00:24:49.250559+00:00
+22500272,2025-26,Detroit Pistons,away,"(""Detroit Pistons"") | ((""Pistons"") + (NBA | basketball))",2025-11-21 00:00:00+00:00,2025-11-23 00:00:00+00:00,success,200,0,0,2026-12-01T00:24:52.723991+00:00
+22500280,2025-26,Oklahoma City Thunder,home,"(""Oklahoma City Thunder"") | ((""Thunder"") + (NBA | basketball))",2025-11-21 23:00:00+00:00,2025-11-23 23:00:00+00:00,success,200,2,2,2026-12-01T00:24:56.161802+00:00
+22500280,2025-26,Portland Trail Blazers,away,"(""Portland Trail Blazers"") | ((""Trail Blazers"") + (NBA | basketball))",2025-11-21 23:00:00+00:00,2025-11-23 23:00:00+00:00,success,200,1,1,2026-12-01T00:24:59.664617+00:00
+22501214,2025-26,Dallas Mavericks,home,"(""Dallas Mavericks"") | ((""Mavericks"") + (NBA | basketball))",2025-12-11 00:30:00+00:00,2025-12-13 00:30:00+00:00,success,200,0,0,2026-12-01T00:25:03.694661+00:00
+22501214,2025-26,Brooklyn Nets,away,"(""Brooklyn Nets"") | ((""Nets"") + (NBA | basketball))",2025-12-11 00:30:00+00:00,2025-12-13 00:30:00+00:00,success,200,0,0,2026-12-01T00:25:07.273590+00:00
+22500405,2025-26,Denver Nuggets,home,"(""Denver Nuggets"") | ((""Nuggets"") + (NBA | basketball))",2025-12-21 01:00:00+00:00,2025-12-23 01:00:00+00:00,success,200,2,2,2026-12-01T00:25:10.952943+00:00
+22500405,2025-26,Utah Jazz,away,"(""Utah Jazz"") | ((""Jazz"") + (NBA | basketball))",2025-12-21 01:00:00+00:00,2025-12-23 01:00:00+00:00,success,200,0,0,2026-12-01T00:25:14.431774+00:00
+22500442,2025-26,Oklahoma City Thunder,home,"(""Oklahoma City Thunder"") | ((""Thunder"") + (NBA | basketball))",2025-12-26 19:30:00+00:00,2025-12-28 19:30:00+00:00,success,200,2,2,2026-12-01T00:25:17.946686+00:00
+22500442,2025-26,Philadelphia 76ers,away,"(""Philadelphia 76ers"") | ((""76ers"" | ""Sixers"") + (NBA | basketball))",2025-12-26 19:30:00+00:00,2025-12-28 19:30:00+00:00,success,200,3,3,2026-12-01T00:25:21.748724+00:00
+22500582,2025-26,San Antonio Spurs,home,"(""San Antonio Spurs"") | ((""Spurs"") + (NBA | basketball))",2026-01-14 00:00:00+00:00,2026-01-16 00:00:00+00:00,success,200,2,2,2026-12-01T00:25:25.636029+00:00
+22500582,2025-26,Milwaukee Bucks,away,"(""Milwaukee Bucks"") | ((""Bucks"") + (NBA | basketball))",2026-01-14 00:00:00+00:00,2026-01-16 00:00:00+00:00,success,200,2,2,2026-12-01T00:25:29.228402+00:00
+22500878,2025-26,Los Angeles Lakers,home,"(""Los Angeles Lakers"") | ((""Lakers"") + (NBA | basketball))",2026-02-28 01:30:00+00:00,2026-03-02 01:30:00+00:00,success,200,3,3,2026-12-01T00:25:33.262997+00:00
+22500878,2025-26,Sacramento Kings,away,"(""Sacramento Kings"") | ((""Kings"") + (NBA | basketball))",2026-02-28 01:30:00+00:00,2026-03-02 01:30:00+00:00,success,200,0,0,2026-12-01T00:25:37.035160+00:00
+22500879,2025-26,Washington Wizards,home,"(""Washington Wizards"") | ((""Wizards"") + (NBA | basketball))",2026-02-28 23:00:00+00:00,2026-03-02 23:00:00+00:00,success,200,3,3,2026-12-01T00:25:40.591053+00:00
+22500879,2025-26,Houston Rockets,away,"(""Houston Rockets"") | ((""Rockets"") + (NBA | basketball))",2026-02-28 23:00:00+00:00,2026-03-02 23:00:00+00:00,success,200,2,2,2026-12-01T00:25:44.199900+00:00
+22501187,2025-26,Cleveland Cavaliers,home,"(""Cleveland Cavaliers"") | ((""Cavaliers"") + (NBA | basketball))",2026-04-10 21:00:00+00:00,2026-04-12 21:00:00+00:00,success,200,2,2,2026-12-01T00:25:47.887125+00:00
+22501187,2025-26,Washington Wizards,away,"(""Washington Wizards"") | ((""Wizards"") + (NBA | basketball))",2026-04-10 21:00:00+00:00,2026-04-12 21:00:00+00:00,success,200,1,1,2026-12-01T00:25:51.303201+00:00
