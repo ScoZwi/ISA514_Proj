@@ -1,0 +1,31 @@
+gameId,season,game_datetime,home_team,away_team
+22400144,2024-25,2024-11-02 20:00:00,Houston Rockets,Golden State Warriors
+22400148,2024-25,2024-11-02 22:00:00,Denver Nuggets,Utah Jazz
+22400293,2024-25,2024-11-27 20:00:00,Memphis Grizzlies,Detroit Pistons
+22400041,2024-25,2024-11-29 14:30:00,Atlanta Hawks,Cleveland Cavaliers
+22400316,2024-25,2024-12-02 19:30:00,Boston Celtics,Miami Heat
+22400414,2024-25,2024-12-26 20:00:00,Memphis Grizzlies,Toronto Raptors
+22400465,2024-25,2025-01-02 20:00:00,Milwaukee Bucks,Brooklyn Nets
+22400534,2024-25,2025-01-11 19:00:00,Detroit Pistons,Toronto Raptors
+22400574,2024-25,2025-01-16 19:30:00,Oklahoma City Thunder,Cleveland Cavaliers
+22400577,2024-25,2025-01-17 19:00:00,Boston Celtics,Orlando Magic
+22400590,2024-25,2025-01-18 21:00:00,Minnesota Timberwolves,Cleveland Cavaliers
+22400754,2024-25,2025-02-09 14:00:00,Milwaukee Bucks,Philadelphia 76ers
+22401004,2024-25,2025-02-13 21:00:00,Utah Jazz,Los Angeles Clippers
+22400966,2024-25,2025-03-14 21:30:00,Utah Jazz,Toronto Raptors
+22400981,2024-25,2025-03-16 19:00:00,Minnesota Timberwolves,Utah Jazz
+22500148,2025-26,2025-11-02 15:30:00,Oklahoma City Thunder,New Orleans Pelicans
+22500034,2025-26,2025-11-07 20:00:00,Memphis Grizzlies,Dallas Mavericks
+22500036,2025-26,2025-11-07 20:00:00,Minnesota Timberwolves,Utah Jazz
+22500247,2025-26,2025-11-17 20:00:00,New Orleans Pelicans,Oklahoma City Thunder
+22500340,2025-26,2025-12-05 19:30:00,Atlanta Hawks,Denver Nuggets
+22501202,2025-26,2025-12-09 20:30:00,Toronto Raptors,New York Knicks
+22500463,2025-26,2025-12-31 15:00:00,Atlanta Hawks,Minnesota Timberwolves
+22500513,2025-26,2026-01-06 20:00:00,Minnesota Timberwolves,Miami Heat
+22500547,2025-26,2026-01-10 21:30:00,Utah Jazz,Charlotte Hornets
+22500587,2025-26,2026-01-16 19:30:00,Brooklyn Nets,Chicago Bulls
+22500646,2025-26,2026-01-24 19:00:00,Orlando Magic,Cleveland Cavaliers
+22500798,2025-26,2026-02-19 20:30:00,San Antonio Spurs,Phoenix Suns
+22500816,2025-26,2026-02-21 20:30:00,New York Knicks,Houston Rockets
+22500893,2025-26,2026-03-04 19:00:00,New York Knicks,Oklahoma City Thunder
+22501128,2025-26,2026-04-03 22:00:00,Sacramento Kings,New Orleans Pelicans
